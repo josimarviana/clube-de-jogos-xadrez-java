@@ -1,0 +1,38 @@
+# Clube de Jogos: xadrez em Java
+
+Repositório do livro **Programação Orientada a Objetos em Java**, da série Clube de Jogos do Córrego Rico, de Josimar Viana Silva. O livro e as aulas estão em <https://aulas.appdahora.com.br>.
+
+Você não recebe o jogo pronto. Recebe as regras, o contrato e os testes de cada aula, e constrói o motor de xadrez com as suas classes.
+
+## O que tem aqui
+
+| Pasta | O que é |
+|---|---|
+| `contracts/contrato/` | o contrato: `Motor`, `FabricaDeMotor`, `Jogador`, `Lance`, `Posicao` e os enums. Não mude estes arquivos. |
+| `student-engine/aluno/` | o seu código: `MotorDoAluno` e as outras classes, com a aula em que cada método é escrito |
+| `student-engine/aula03/` | a `Peca` da aula 3, pronta |
+| `tests/aulaNN/` | os testes JUnit 5 de cada aula |
+| `examples/posicoes/` | posições em FEN |
+| `gui/`, `ai/` | o tabuleiro JavaFX e a IA do autor, que chegam depois da última aula |
+
+## Como rodar os testes
+
+Você precisa do JDK 21 e do Maven.
+
+```bash
+mvn test                              # todas as aulas
+mvn test -Dtest='aula12.*Test'        # só uma aula
+bash tests/confere-aulas.sh           # as aulas listadas em aulas-feitas.txt
+```
+
+Os testes acham o seu motor pela `FabricaDeMotor`: o arquivo `student-engine/META-INF/services/contrato.FabricaDeMotor` diz qual classe usar.
+
+Algumas aulas (1, 2, 4, 6, 9, 10, 13 e 17) testam as classes que a própria aula desenha. Os testes delas chegam junto com a aula.
+
+## A CI
+
+A cada push, o GitHub compila tudo e roda os testes de todas as aulas. Ela só fica vermelha se algo não compilar, ou se falhar uma aula que você marcou em `aulas-feitas.txt`.
+
+## Licença
+
+O código é MIT (veja `LICENSE`). Textos e imagens são CC BY 4.0, salvo o que estiver em `CREDITOS.md`.

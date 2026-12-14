@@ -1,0 +1,16 @@
+name: testes
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - name: Tudo compila e os testes de todas as aulas rodam (as falhas do que ainda não foi escrito são esperadas)
+        run: mvn -B test -Dmaven.test.failure.ignore=true
+      - name: As aulas marcadas em aulas-feitas.txt passam
+        run: bash tests/confere-aulas.sh

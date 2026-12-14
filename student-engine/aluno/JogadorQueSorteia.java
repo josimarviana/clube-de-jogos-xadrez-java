@@ -1,0 +1,19 @@
+package aluno;
+
+import contrato.Jogador;
+import contrato.Lance;
+import contrato.Motor;
+
+/** Aula 14: o computador que sorteia um lance legal. Com a mesma semente, sorteia o mesmo lance. */
+public class JogadorQueSorteia implements Jogador {
+
+    public JogadorQueSorteia(long semente) {
+        // aula 14: escreva aqui (guarde um java.util.Random com a semente)
+    }
+
+    @Override
+    public Lance escolherLance(Motor copia) {
+        // aula 14: escreva aqui (IllegalStateException se não houver lance legal)
+        throw new UnsupportedOperationException("aula 14: escolherLance ainda não foi escrito");
+    }
+}

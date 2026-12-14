@@ -1,0 +1,7 @@
+# Posições das regras do livro 2 (FEN com os quatro primeiros campos)
+rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -   # posição inicial
+r3k2r/8/8/8/8/5b2/8/R3K2R w KQkq -                      # roque: O-O vale, O-O-O não (o bispo ataca d1)
+4k3/8/8/3pP3/8/8/8/4K3 w - d6                           # en passant: exd6
+7k/5Q2/6K1/8/8/8/8/8 b - -                              # afogamento: empate
+6k1/5ppp/8/8/8/8/8/R5K1 w - -                           # mate do corredor em 1: Ta8#
+r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq -   # Kiwipete, para o perft
