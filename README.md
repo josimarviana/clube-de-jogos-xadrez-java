@@ -11,6 +11,7 @@ Você não recebe o jogo pronto. Recebe as regras, o contrato e os testes de cad
 | `contracts/contrato/` | o contrato: `Motor`, `FabricaDeMotor`, `Jogador`, `Lance`, `Posicao` e os enums. Não mude estes arquivos. |
 | `student-engine/aluno/` | o seu código: `MotorDoAluno` e as outras classes, com a aula em que cada método é escrito |
 | `student-engine/aula01/` | o `TabuleiroTexto` da aula 1, pronto |
+| `student-engine/aula02/` | os dois `Tabuleiro` da aula 2 (xadrez e damas), em pacotes, prontos |
 | `student-engine/aula03/` | a `Peca` da aula 3, pronta |
 | `tests/aulaNN/` | os testes JUnit 5 de cada aula |
 | `examples/posicoes/` | posições em FEN |
