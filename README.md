@@ -15,6 +15,7 @@ Você não recebe o jogo pronto. Recebe as regras, o contrato e os testes de cad
 | `student-engine/aula03/` | a `Peca` da aula 3, pronta |
 | `student-engine/aula04/` | a `Peca` com `copia()` e a `Copia` da aula 4, prontas |
 | `student-engine/aula05/` | a `Peca` com construtores e a `Posicao` válida da aula 5, prontas |
+| `student-engine/aula06/` | a `Posicao` imutável, a `Peca` encapsulada e o `Tabuleiro` com interface pública da aula 6, prontos |
 | `tests/aulaNN/` | os testes JUnit 5 de cada aula |
 | `examples/posicoes/` | posições em FEN |
 | `gui/`, `ai/` | o tabuleiro JavaFX e a IA do autor, que chegam depois da última aula |
