@@ -16,6 +16,7 @@ Você não recebe o jogo pronto. Recebe as regras, o contrato e os testes de cad
 | `student-engine/aula04/` | a `Peca` com `copia()` e a `Copia` da aula 4, prontas |
 | `student-engine/aula05/` | a `Peca` com construtores e a `Posicao` válida da aula 5, prontas |
 | `student-engine/aula06/` | a `Posicao` imutável, a `Peca` encapsulada e o `Tabuleiro` com interface pública da aula 6, prontos |
+| `student-engine/aula07/` | a `Posicao` e o `Lance` como records, a `Peca` e o `Tabuleiro` com `toString` da aula 7, prontos |
 | `tests/aulaNN/` | os testes JUnit 5 de cada aula |
 | `examples/posicoes/` | posições em FEN |
 | `gui/`, `ai/` | o tabuleiro JavaFX e a IA do autor, que chegam depois da última aula |
@@ -32,7 +33,7 @@ bash tests/confere-aulas.sh           # as aulas listadas em aulas-feitas.txt
 
 Os testes acham o seu motor pela `FabricaDeMotor`: o arquivo `student-engine/META-INF/services/contrato.FabricaDeMotor` diz qual classe usar.
 
-Algumas aulas (1, 2, 4, 6, 9, 10, 13 e 17) testam as classes que a própria aula desenha. Os testes delas chegam junto com a aula.
+Algumas aulas (1, 2, 4, 6, 7, 9, 10, 13 e 17) testam as classes que a própria aula desenha. Os testes delas chegam junto com a aula.
 
 ## A CI
 
