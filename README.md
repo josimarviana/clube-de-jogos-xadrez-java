@@ -1,6 +1,6 @@
 # Clube de Jogos: xadrez em Java
 
-Repositório do livro **Programação Orientada a Objetos em Java**, da série Clube de Jogos do Córrego Rico, de Josimar Viana Silva. O livro e as aulas estão em <https://aulas.appdahora.com.br>.
+Repositório do livro **Programação Orientada a Objetos em Java**, da série Clube de Jogos do Córrego Rico, de Josimar Viana Silva. O livro e as aulas estão em <https://cursos.corregorico.com.br>.
 
 Você não recebe o jogo pronto. Recebe as regras, o contrato e os testes de cada aula, e constrói o motor de xadrez com as suas classes.
 
