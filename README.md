@@ -17,6 +17,9 @@ Você não recebe o jogo pronto. Recebe as regras, o contrato e os testes de cad
 | `student-engine/aula05/` | a `Peca` com construtores e a `Posicao` válida da aula 5, prontas |
 | `student-engine/aula06/` | a `Posicao` imutável, a `Peca` encapsulada e o `Tabuleiro` com interface pública da aula 6, prontos |
 | `student-engine/aula07/` | a `Posicao` e o `Lance` como records, a `Peca` e o `Tabuleiro` com `toString` da aula 7, prontos |
+| `student-engine/aula08/` | os enums `Cor` e `TipoPeca`, as constantes e a `Notacao` da aula 8, prontos |
+| `student-engine/aula09/` | o `Socio` e a `Partida` com o tabuleiro por composição da aula 9, prontos |
+| `student-engine/aula10/` | a `Partida` com o histórico e as capturadas em listas da aula 10, pronta |
 | `tests/aulaNN/` | os testes JUnit 5 de cada aula |
 | `examples/posicoes/` | posições em FEN |
 | `gui/`, `ai/` | o tabuleiro JavaFX e a IA do autor, que chegam depois da última aula |
