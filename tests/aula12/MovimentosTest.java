@@ -1,4 +1,4 @@
-package aula11;
+package aula12;
 
 import contrato.Motor;
 import org.junit.jupiter.api.Test;
@@ -6,7 +6,10 @@ import org.junit.jupiter.api.Test;
 import static apoio.Xadrez.*;
 import static org.junit.jupiter.api.Assertions.*;
 
-/** Aula 11: os lances de cada peça num tabuleiro quase vazio (os dois reis ficam onde não atrapalham). */
+/**
+ * Aula 12: os lances de cada peça num tabuleiro quase vazio (os dois reis ficam onde não atrapalham).
+ * Veio da aula 11 no ciclo 44: passa pelo motor do aluno (lancesLegais), que a aula 12 escreve.
+ */
 class MovimentosTest {
 
     @Test
