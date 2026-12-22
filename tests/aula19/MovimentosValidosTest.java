@@ -1,4 +1,4 @@
-package aula12;
+package aula19;
 
 import org.junit.jupiter.api.Test;
 
@@ -7,7 +7,7 @@ import java.util.Set;
 import static apoio.Xadrez.*;
 import static org.junit.jupiter.api.Assertions.*;
 
-/** Aula 12: movimentosValidos() de cada peça, com bloqueios e capturas. */
+/** Aula 19: os lances legais de cada peça pelo motor do aluno, com bloqueios e capturas (veio da aula 12 no ciclo 49: usa o FEN). */
 class MovimentosValidosTest {
 
     @Test
