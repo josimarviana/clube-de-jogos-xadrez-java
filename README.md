@@ -22,6 +22,7 @@ Você não recebe o jogo pronto. Recebe as regras, o contrato e os testes de cad
 | `student-engine/aula10/` | a `Partida` com o histórico e as capturadas em listas da aula 10, pronta |
 | `student-engine/aula11/` | a `Peca` como superclasse e as subclasses `Torre`, `Bispo` e `Cavalo` da aula 11, prontas |
 | `student-engine/aula12/` | a `Peca` com o `alcanca` que as seis subclasses sobrescrevem e o `Tabuleiro` sem a escada de `instanceof`, da aula 12, prontos |
+| `student-engine/aula13/` | a `Peca` abstrata, com a fábrica `Peca.nova` e os métodos modelo `casasAlcancadas` e `notacao`, e a `Partida` com a súmula, da aula 13, prontas |
 | `tests/aulaNN/` | os testes JUnit 5 de cada aula |
 | `examples/posicoes/` | posições em FEN |
 | `gui/`, `ai/` | o tabuleiro JavaFX e a IA do autor, que chegam depois da última aula |
