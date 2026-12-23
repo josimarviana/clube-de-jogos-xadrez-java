@@ -87,7 +87,8 @@ public abstract class Peca {
     /** "Torre das brancas em a1", e " (capturada)" no fim, se for o caso. */
     @Override
     public String toString() {
-        return tipo.getNome() + " das " + cor + " em " + posicao + (capturada ? " (capturada)" : "");
+        return tipo.getNome() + " das " + cor + " em " + posicao
+                + (capturada ? " (capturada)" : "");
     }
 
     /** Se a peça anda até o destino, num tabuleiro vazio. Sem corpo: cada subclasse escreve o seu. */

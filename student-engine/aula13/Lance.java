@@ -14,7 +14,8 @@ public record Lance(Posicao origem, Posicao destino) {
             throw new IllegalArgumentException("o lance precisa de origem e destino");
         }
         if (origem.equals(destino)) {
-            throw new IllegalArgumentException("a peça não sai do lugar: " + origem + origem);
+            throw new IllegalArgumentException(
+                    "a peça não sai do lugar: " + origem + origem);
         }
     }
 

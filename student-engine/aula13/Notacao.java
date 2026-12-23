@@ -17,7 +17,8 @@ public final class Notacao {
 
     /** A casa existe no tabuleiro? */
     public static boolean dentro(int linha, int coluna) {
-        return linha >= 0 && linha < Tabuleiro.TAMANHO && coluna >= 0 && coluna < Tabuleiro.TAMANHO;
+        return linha >= 0 && linha < Tabuleiro.TAMANHO
+                && coluna >= 0 && coluna < Tabuleiro.TAMANHO;
     }
 
     /** A fileira '8' é a linha 0, e a fileira '1' é a linha 7. */

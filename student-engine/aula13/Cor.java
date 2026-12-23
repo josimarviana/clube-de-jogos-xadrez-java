@@ -29,6 +29,7 @@ public enum Cor {
                 }
             }
         }
-        throw new IllegalArgumentException("cor inválida: " + texto + " (use brancas ou pretas)");
+        throw new IllegalArgumentException(
+                "cor inválida: " + texto + " (use brancas ou pretas)");
     }
 }

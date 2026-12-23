@@ -10,7 +10,8 @@ public record Posicao(int linha, int coluna) {
 
     public Posicao {
         if (!Notacao.dentro(linha, coluna)) {
-            throw new IllegalArgumentException("casa fora do tabuleiro: (" + linha + ", " + coluna + ")");
+            throw new IllegalArgumentException(
+                    "casa fora do tabuleiro: (" + linha + ", " + coluna + ")");
         }
     }
 

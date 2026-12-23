@@ -19,7 +19,7 @@ public class Partida {
     private final Socio pretas;
     private final Tabuleiro tabuleiro;
     private final List<Lance> lances = new ArrayList<>();
-    private final List<String> sumula = new ArrayList<>();   // os mesmos lances, como na súmula
+    private final List<String> sumula = new ArrayList<>();   // a súmula
     private final List<Peca> capturadas = new ArrayList<>();
     private Cor vez = Cor.BRANCAS;
 
@@ -28,7 +28,8 @@ public class Partida {
             throw new IllegalArgumentException("a partida precisa de dois sócios");
         }
         if (brancas.equals(pretas)) {
-            throw new IllegalArgumentException("ninguém joga contra si mesmo: " + brancas);
+            throw new IllegalArgumentException(
+                    "ninguém joga contra si mesmo: " + brancas);
         }
         this.brancas = brancas;
         this.pretas = pretas;
@@ -63,7 +64,7 @@ public class Partida {
         Peca peca = tabuleiro.pecaEm(lance.origem());
         if (peca == null || !peca.ehDaCor(vez)) return false;
         Peca alvo = tabuleiro.pecaEm(lance.destino());
-        String jogada = peca.notacao(lance.destino(), alvo != null);   // antes de a peça sair
+        String jogada = peca.notacao(lance.destino(), alvo != null);   // antes de mover
         if (!tabuleiro.mover(lance)) return false;
         lances.add(lance);
         sumula.add(jogada);

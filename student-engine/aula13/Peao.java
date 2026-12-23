@@ -43,6 +43,7 @@ public class Peao extends Peca {
     /** O peão não tem letra: anda "e4"; captura com a coluna de onde sai, "exd5". */
     @Override
     protected String prefixo(boolean captura) {
-        return captura ? "" + (char) (Notacao.PRIMEIRA_COLUNA + getPosicao().coluna()) : "";
+        if (!captura) return "";
+        return "" + (char) (Notacao.PRIMEIRA_COLUNA + getPosicao().coluna());
     }
 }

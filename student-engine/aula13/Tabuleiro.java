@@ -90,7 +90,7 @@ public class Tabuleiro {
     private boolean permite(Peca peca, Posicao destino) {
         Peca alvo = pecaEm(destino);
         if (alvo == null) {
-            if (!peca.alcanca(destino)) return false;       // a peça responde, seja qual for
+            if (!peca.alcanca(destino)) return false;       // a peça responde
         } else {
             if (alvo.ehDaCor(peca.getCor())) return false;
             if (alvo.getTipo() == TipoPeca.REI) return false;
