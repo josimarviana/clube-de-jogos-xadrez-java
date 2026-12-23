@@ -4,7 +4,11 @@ import contrato.Jogador;
 import contrato.Lance;
 import contrato.Motor;
 
-/** Aula 14: o computador que sorteia um lance legal. Com a mesma semente, sorteia o mesmo lance. */
+/**
+ * Aula 14: o computador que sorteia um lance legal. Com a mesma semente, sorteia o mesmo lance.
+ * A versão da aula, com a Partida, está em aula14/. Esta usa o Motor do contrato, e os testes
+ * dela estão em tests/aula19, quando o seu motor já monta uma posição.
+ */
 public class JogadorQueSorteia implements Jogador {
 
     public JogadorQueSorteia(long semente) {
