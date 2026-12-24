@@ -43,7 +43,7 @@ public class Pessoa implements Jogador {
         throw new IllegalStateException(getNome() + " não digitou um lance");
     }
 
-    /** Para onde a peça recusada pode ir, se for de quem joga: ". De e2 dá para ir a e4 e3". */
+    /** Para onde a peça recusada pode ir, se for de quem joga: ". Pode ir a: e4 e3". */
     private String ajuda(Partida copia, Lance recusado) {
         Posicao origem = recusado.origem();
         Peca peca = copia.pecaEm(origem.toString());
@@ -52,7 +52,7 @@ public class Pessoa implements Jogador {
         for (Posicao destino : copia.movimentosValidos(origem.toString())) {
             casas.append(' ').append(destino);
         }
-        return casas.isEmpty() ? ". De " + origem + " ela não sai agora"
-                : ". De " + origem + " dá para ir a" + casas;
+        return casas.isEmpty() ? ". Não sai agora"
+                : ". Pode ir a:" + casas;
     }
 }

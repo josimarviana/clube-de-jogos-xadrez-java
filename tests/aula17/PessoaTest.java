@@ -47,13 +47,13 @@ class PessoaTest {
     @Test
     void normal_digitacaoELanceIlegalTemRespostasDiferentes() {
         assertEquals("Carla, lance malformado: e2. Escreva como e2e4\n"
-                + "Carla, lance ilegal e2e5: Peão de e2 não chega a e5. De e2 dá para ir a e4 e3\n",
+                + "Carla, lance ilegal e2e5: Peão de e2 não chega a e5. Pode ir a: e4 e3\n",
                 tela("e2 e2e5 e2e4", LanceIlegalTest.nova()));
     }
 
     @Test
     void limite_aPecaPresaEACasaDosOutros() {
-        assertEquals("Carla, lance ilegal f1c4: há uma peça entre f1 e c4. De f1 ela não sai agora\n"
+        assertEquals("Carla, lance ilegal f1c4: há uma peça entre f1 e c4. Não sai agora\n"
                 + "Carla, lance ilegal e7e5: a vez é das brancas\n"
                 + "Carla, lance ilegal e4e5: a casa e4 está vazia\n",
                 tela("f1c4 e7e5 e4e5 e2e4", LanceIlegalTest.nova()));
