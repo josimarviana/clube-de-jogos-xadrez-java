@@ -1,11 +1,11 @@
-package aula15;
+package aula19;
 
 import org.junit.jupiter.api.Test;
 
 import static apoio.Xadrez.*;
 import static org.junit.jupiter.api.Assertions.*;
 
-/** Aula 15: a dama anda como torre e como bispo (composição). */
+/** Aula 19: a dama pelo motor do aluno, com o FEN. As classes dela são da aula 15. */
 class DamaTest {
 
     @Test
