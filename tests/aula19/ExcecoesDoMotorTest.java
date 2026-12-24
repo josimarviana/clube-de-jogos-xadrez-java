@@ -1,4 +1,4 @@
-package aula16;
+package aula19;
 
 import contrato.Lance;
 import contrato.LanceIlegalException;
@@ -8,8 +8,8 @@ import org.junit.jupiter.api.Test;
 import static apoio.Xadrez.*;
 import static org.junit.jupiter.api.Assertions.*;
 
-/** Aula 16: exceções no motor. */
-class ExcecoesTest {
+/** Aula 19: o motor também recusa com exceção (a ideia é da aula 16; a LanceIlegalException, da 17). */
+class ExcecoesDoMotorTest {
 
     @Test
     void normal_lanceLegalMudaAVez() {
