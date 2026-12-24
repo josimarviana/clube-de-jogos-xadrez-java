@@ -26,6 +26,7 @@ Você não recebe o jogo pronto. Recebe as regras, o contrato e os testes de cad
 | `student-engine/aula14/` | a interface `Jogador`, com a `Pessoa`, o `JogadorQueSorteia` e o `JogadorGuloso`, a `Mesa` que joga com qualquer um deles, o `Lance` comparável e o `PorCaptura`, da aula 14, prontos |
 | `student-engine/aula15/` | a `Direcao` e o `Movimento`, que cada `Peca` guarda e consulta, e o `Tabuleiro` com a lista das torres que ainda não se mexeram, da aula 15, prontos |
 | `student-engine/aula16/` | o `Tabuleiro` e a `Partida` que recusam com exceção e dizem o motivo, a `Mesa` com o `finally` e o `Fichario`, que lê a súmula de um arquivo, da aula 16, prontos |
+| `student-engine/aula17/` | a `LanceIlegalException` e a `SumulaInvalidaException`, a `Pessoa` que separa digitação de lance ilegal e o `Fichario` que grava a partida com `try` com recursos, da aula 17, prontos |
 | `tests/aulaNN/` | os testes JUnit 5 de cada aula |
 | `examples/posicoes/` | posições em FEN |
 | `gui/`, `ai/` | o tabuleiro JavaFX e a IA do autor, que chegam depois da última aula |
