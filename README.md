@@ -30,6 +30,7 @@ Você não recebe o jogo pronto. Recebe as regras, o contrato e os testes de cad
 | `student-engine/aula18/` | o roque, no `Rei`, no `Tabuleiro` e na `Partida`, da aula 18, pronto. Nesta aula, quem escreve os testes é você; compare depois com `tests/aula18/` |
 | `student-engine/aula19/` | a `Fen`, que lê e escreve uma posição em texto, a `Partida` que começa de uma posição dada, o xeque e o xeque-mate, da aula 19, prontos |
 | `student-engine/aula20/` | o conjunto das casas atacadas no `Tabuleiro`, o rei que não fica em xeque, o roque completo e a `Partida` que conta as posições num mapa e sabe quando empata, da aula 20, prontos |
+| `student-engine/aula21/` | a `Pilha<T>`, os `Extremos` com o método genérico, a `Partida` que desfaz e refaz lances e responde com `Optional`, da aula 21, prontos |
 | `tests/aulaNN/` | os testes JUnit 5 de cada aula |
 | `examples/posicoes/` | posições em FEN |
 | `gui/`, `ai/` | o tabuleiro JavaFX e a IA do autor, que chegam depois da última aula |

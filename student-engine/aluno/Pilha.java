@@ -2,7 +2,7 @@ package aluno;
 
 import java.util.Optional;
 
-/** Aula 21: uma pilha genérica, para desfazer e refazer. */
+/** Aula 21: a sua pilha genérica, para o desfazer do motor (aula 24). */
 public class Pilha<T> {
 
     public void empilhar(T item) {
