@@ -61,6 +61,7 @@ public class Telao {
 
     /** O FEN de seis campos, para colar em outro programa de xadrez. */
     public String fen() {
-        return partida.paraFen() + " " + partida.semProgresso() + " " + partida.numeroDoLance();
+        return partida.paraFen() + " " + partida.semProgresso()
+                + " " + partida.numeroDoLance();
     }
 }

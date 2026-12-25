@@ -16,7 +16,8 @@ class Repeticoes {
 
     /** Uma aparição a menos. Na última, a posição sai do mapa. */
     void descontar(Tabuleiro tabuleiro, Cor vez) {
-        vezes.computeIfPresent(chave(tabuleiro, vez), (posicao, n) -> n == 1 ? null : n - 1);
+        vezes.computeIfPresent(chave(tabuleiro, vez),
+                (posicao, n) -> n == 1 ? null : n - 1);
     }
 
     int vezes(Tabuleiro tabuleiro, Cor vez) {

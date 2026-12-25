@@ -236,7 +236,8 @@ public class Partida {
             if (!estaEmXeque()) return Situacao.EMPATE;         // afogamento
             return vez == Cor.PRETAS ? Situacao.VITORIA_BRANCAS : Situacao.VITORIA_PRETAS;
         }
-        boolean empate = empatePedido || regras.stream().anyMatch(regra -> regra.vale(this));
+        boolean empate = empatePedido
+                || regras.stream().anyMatch(regra -> regra.vale(this));
         return empate ? Situacao.EMPATE : Situacao.EM_ANDAMENTO;
     }
 
