@@ -36,7 +36,7 @@ public class MotorDoAluno implements Motor {
 
     @Override
     public boolean estaEmXeque() {
-        // aula 20: escreva aqui
+        // aula 19: escreva aqui
         return false;
     }
 

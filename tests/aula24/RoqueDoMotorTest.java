@@ -1,4 +1,4 @@
-package aula19;
+package aula24;
 
 import contrato.Lance;
 import contrato.Motor;
@@ -7,7 +7,7 @@ import org.junit.jupiter.api.Test;
 import static apoio.Xadrez.*;
 import static org.junit.jupiter.api.Assertions.*;
 
-/** O roque pelo contrato: precisa do seu MotorDoAluno e do FEN, e por isso chega na aula 19. */
+/** O roque pelo contrato: precisa do seu MotorDoAluno e do FEN, e por isso chega na aula 24. */
 class RoqueDoMotorTest {
 
     @Test

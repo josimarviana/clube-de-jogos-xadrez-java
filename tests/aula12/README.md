@@ -15,6 +15,6 @@ Quatro experimentos para fazer:
 - troque o `return caminhoLivre(...)` por `return true`: 4 testes falham (a torre de a1 atravessa o peão de a2);
 - volte a escada de `instanceof` da aula 11, com o rei e a dama mas sem o peão: 4 testes falham, e o peão aceita `e2e5`.
 
-O `MovimentosTest` e o `MovimentosValidosTest`, que estavam aqui, foram para a aula 19: eles montam as posições pelo FEN e passam pelo motor do aluno (`lancesLegais`).
+O `MovimentosTest` e o `MovimentosValidosTest`, que estavam aqui, foram para a aula 24: eles montam as posições pelo FEN e passam pelo motor do aluno (`lancesLegais`).
 
 Rode com `bash tests/confere-aulas.sh 12` ou `mvn test -Dtest='aula12.*Test'`.

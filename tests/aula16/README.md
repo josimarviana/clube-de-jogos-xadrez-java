@@ -13,6 +13,6 @@ Quatro experimentos para fazer:
 - na `Mesa`, tire o `finally` e apague a placa antes do `return`: só 1 teste falha;
 - na `Pessoa`, troque para `catch (Exception e)`: nenhum falha. Por que é pior mesmo assim?
 
-O `ExcecoesTest`, que estava aqui, foi para a aula 19, com o nome `ExcecoesDoMotorTest`: ele usa o FEN e passa pelo motor do aluno.
+O `ExcecoesTest`, que estava aqui, foi para a aula 24, com o nome `ExcecoesDoMotorTest`: ele usa o FEN e passa pelo motor do aluno.
 
 Rode com `bash tests/confere-aulas.sh 16` ou `mvn test -Dtest='aula16.*Test'`.

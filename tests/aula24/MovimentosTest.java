@@ -1,4 +1,4 @@
-package aula19;
+package aula24;
 
 import contrato.Motor;
 import org.junit.jupiter.api.Test;
@@ -7,8 +7,8 @@ import static apoio.Xadrez.*;
 import static org.junit.jupiter.api.Assertions.*;
 
 /**
- * Aula 19: os lances de cada peça num tabuleiro quase vazio (os dois reis ficam onde não atrapalham).
- * Veio da aula 11 (ciclo 44) e da aula 12 (ciclo 49): passa pelo motor do aluno (lancesLegais) e pelo FEN, da aula 19.
+ * O motor pelo contrato: os lances de cada peça num tabuleiro quase vazio (os dois reis ficam onde não atrapalham).
+ * Veio da aula 11 (ciclo 44) e da aula 12 (ciclo 49): passa pelo motor do aluno (lancesLegais) e pelo FEN.
  */
 class MovimentosTest {
 

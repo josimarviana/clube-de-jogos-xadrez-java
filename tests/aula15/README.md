@@ -13,6 +13,6 @@ Quatro experimentos para fazer:
 - no `Movimento`, guarde a lista recebida sem o `List.copyOf`: só 1 teste falha;
 - no `Rei`, tire o `umPasso()`: 2 testes falham.
 
-O `DamaTest`, que estava aqui, foi para a aula 19: ele monta as posições pelo FEN e passa pelo motor do aluno.
+O `DamaTest`, que estava aqui, foi para a aula 24: ele monta as posições pelo FEN e passa pelo motor do aluno.
 
 Rode com `bash tests/confere-aulas.sh 15` ou `mvn test -Dtest='aula15.*Test'`.

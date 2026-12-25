@@ -1,4 +1,4 @@
-package aula19;
+package aula24;
 
 import aluno.JogadorQueSorteia;
 import contrato.Lance;
@@ -8,7 +8,7 @@ import org.junit.jupiter.api.Test;
 import static apoio.Xadrez.*;
 import static org.junit.jupiter.api.Assertions.*;
 
-/** Aula 19: o computador que sorteia, da aula 14, agora com o Motor do contrato (as posições vêm pelo FEN). */
+/** O motor pelo contrato: o computador que sorteia, da aula 14, agora com o Motor do contrato (as posições vêm pelo FEN). */
 class JogadorQueSorteiaTest {
 
     @Test

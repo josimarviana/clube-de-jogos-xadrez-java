@@ -1,11 +1,11 @@
-package aula19;
+package aula24;
 
 import org.junit.jupiter.api.Test;
 
 import static apoio.Xadrez.*;
 import static org.junit.jupiter.api.Assertions.*;
 
-/** Aula 19: a dama pelo motor do aluno, com o FEN. As classes dela são da aula 15. */
+/** O motor pelo contrato: a dama pelo motor do aluno, com o FEN. As classes dela são da aula 15. */
 class DamaTest {
 
     @Test

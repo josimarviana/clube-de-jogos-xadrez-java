@@ -14,6 +14,6 @@ Três experimentos para fazer:
 - escreva o `alcanca` do `Cavalo` como `dl + dc == 3`: três testes falham (o cavalo passa a alcançar 12 casas do centro, quatro do canto a1, e o d4d7 é aceito);
 - tire o `extends Peca` do `Cavalo` e copie para ele os atributos da `Peca`: a `Peca`, o `Tabuleiro` e os testes deixam de compilar (`incompatible types: Cavalo cannot be converted to Peca`).
 
-O `MovimentosTest`, que estava aqui, foi para a aula 12 e depois para a aula 19: ele monta as posições pelo FEN e passa pelo motor do aluno (`lancesLegais`).
+O `MovimentosTest`, que estava aqui, foi para a aula 12 e hoje está na aula 24: ele monta as posições pelo FEN e passa pelo motor do aluno (`lancesLegais`).
 
 Rode com `bash tests/confere-aulas.sh 11` ou `mvn test -Dtest='aula11.*Test'`.

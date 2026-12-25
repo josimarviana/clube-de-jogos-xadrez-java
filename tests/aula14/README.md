@@ -13,6 +13,6 @@ Quatro experimentos para fazer:
 - na `Partida`, tire o `Collections.sort(validos)`: 3 testes falham;
 - na `Pessoa`, apague o `getNome`: tudo compila, por causa do `default`, e 3 testes falham (a súmula diz `Pessoa`).
 
-O teste do `JogadorQueSorteia` do pacote `aluno`, que usa o `Motor` do contrato, está em `tests/aula19`.
+O teste do `JogadorQueSorteia` do pacote `aluno`, que usa o `Motor` do contrato, está em `tests/aula24`.
 
 Rode com `bash tests/confere-aulas.sh 14` ou `mvn test -Dtest='aula14.*Test'`.
