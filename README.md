@@ -32,6 +32,7 @@ Você não recebe o jogo pronto. Recebe as regras, o contrato e os testes de cad
 | `student-engine/aula20/` | o conjunto das casas atacadas no `Tabuleiro`, o rei que não fica em xeque, o roque completo e a `Partida` que conta as posições num mapa e sabe quando empata, da aula 20, prontos |
 | `student-engine/aula21/` | a `Pilha<T>`, os `Extremos` com o método genérico, a `Partida` que desfaz e refaz lances e responde com `Optional`, da aula 21, prontos |
 | `student-engine/aula22/` | a `Peca` com a ordem por valor, o `Tabuleiro` e a `Partida` com streams, as capturadas em ordem, as capturas possíveis, o placar e o `JogadorGuloso` sem o `PorCaptura`, da aula 22, prontos |
+| `student-engine/aula23/` | a `Partida` dividida por motivo de mudança, com a `Sumula`, as `Repeticoes` e o `Telao`, e as regras de empate (`RegraDeEmpate`) nas listas do `Regulamento`, da aula 23, prontas |
 | `tests/aulaNN/` | os testes JUnit 5 de cada aula |
 | `examples/posicoes/` | posições em FEN |
 | `gui/`, `ai/` | o tabuleiro JavaFX e a IA do autor, que chegam depois da última aula |
@@ -48,7 +49,7 @@ bash tests/confere-aulas.sh           # as aulas listadas em aulas-feitas.txt
 
 Os testes acham o seu motor pela `FabricaDeMotor`: o arquivo `student-engine/META-INF/services/contrato.FabricaDeMotor` diz qual classe usar.
 
-Algumas aulas (1, 2, 4, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21 e 22) testam as classes que a própria aula desenha. Os testes delas chegam junto com a aula.
+Algumas aulas (1, 2, 4, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22 e 23) testam as classes que a própria aula desenha. Os testes delas chegam junto com a aula.
 
 ## A CI
 

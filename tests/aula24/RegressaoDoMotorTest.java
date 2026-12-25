@@ -1,4 +1,4 @@
-package aula23;
+package aula24;
 
 import contrato.Lance;
 import contrato.LanceIlegalException;
@@ -8,8 +8,8 @@ import org.junit.jupiter.api.Test;
 import static apoio.Xadrez.*;
 import static org.junit.jupiter.api.Assertions.*;
 
-/** Aula 23: regras, xeque e tela separados; regressão, notação e perft de 1 a 3. */
-class RegressaoTest {
+/** Aula 24: o motor completo; regressão, notação e perft de 1 a 3. */
+class RegressaoDoMotorTest {
 
     @Test
     void normal_perftDaPosicaoInicial() {
