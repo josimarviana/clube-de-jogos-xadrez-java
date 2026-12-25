@@ -1,4 +1,4 @@
-package aula22;
+package aula24;
 
 import aluno.Material;
 import contrato.Cor;
@@ -8,8 +8,8 @@ import org.junit.jupiter.api.Test;
 import static apoio.Xadrez.*;
 import static org.junit.jupiter.api.Assertions.*;
 
-/** Aula 22: material com streams. */
-class MaterialTest {
+/** O material do motor, com streams (escrito na aula 22). Precisa do Motor, que você completa na aula 24. */
+class MaterialDoMotorTest {
 
     @Test
     void normal_materialInicial39x39() {
