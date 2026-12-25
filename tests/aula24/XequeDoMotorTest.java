@@ -1,4 +1,4 @@
-package aula20;
+package aula24;
 
 import contrato.Lance;
 import contrato.Motor;
@@ -8,8 +8,8 @@ import org.junit.jupiter.api.Test;
 import static apoio.Xadrez.*;
 import static org.junit.jupiter.api.Assertions.*;
 
-/** Aula 20: casas atacadas, xeque, mate, afogamento e empate combinado. */
-class XequeTest {
+/** Motor do aluno: casas atacadas, xeque, mate, afogamento e empate combinado. */
+class XequeDoMotorTest {
 
     @Test
     void normal_xeque() {
