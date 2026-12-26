@@ -169,7 +169,7 @@ public final class Mesa {
         if (lances.size() == 1) {
             jogar(lances.get(0));
         } else if (lances.size() > 1) {
-            promocoes = lances;                  // a mesma casa, com peças diferentes: falta escolher
+            promocoes = lances;                  // falta escolher a peça
         } else {
             escolher(casa);
         }

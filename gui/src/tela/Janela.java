@@ -77,7 +77,8 @@ public class Janela extends Application {
     // ---------- desenhar: tudo de novo, a partir do que a mesa responde ----------
 
     void redesenhar() {
-        Set<Posicao> destinos = mesa.lancesDaEscolhida().stream().map(Lance::destino).collect(Collectors.toSet());
+        Set<Posicao> destinos = mesa.lancesDaEscolhida().stream()
+                .map(Lance::destino).collect(Collectors.toSet());
         for (int linha = 0; linha < 8; linha++) {
             for (int coluna = 0; coluna < 8; coluna++) {
                 desenharCasa(new Posicao(linha, coluna), destinos);
