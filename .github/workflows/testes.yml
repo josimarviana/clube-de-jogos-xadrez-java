@@ -14,3 +14,5 @@ jobs:
         run: mvn -B test -Dmaven.test.failure.ignore=true
       - name: As aulas marcadas em aulas-feitas.txt passam
         run: bash tests/confere-aulas.sh
+      - name: O tabuleiro na tela compila, e os testes da mesa passam (sem abrir janela)
+        run: mvn -B -f gui/pom.xml test

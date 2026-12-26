@@ -1,0 +1,28 @@
+/* As cores do livro 2: laranja, do #3a1603 ao #a34a0c. Cantos retos. */
+.root { -fx-font-size: 13px;
+        -fx-background-color: #fbf6f0; -fx-focus-color: #a34a0c; -fx-faint-focus-color: transparent; -fx-accent: #a34a0c; }
+.faixa { -fx-background-color: linear-gradient(to right, #3a1603, #a34a0c); -fx-padding: 14 20 14 20; }
+.faixa .label { -fx-text-fill: #f6dfc9; }
+.faixa .titulo { -fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold; }
+.tabuleiro { -fx-padding: 16 20 12 12; }
+.coordenada { -fx-text-fill: #6e3208; -fx-padding: 4 8 4 8; }
+.casa { -fx-border-color: transparent; -fx-border-width: 3; }
+.clara { -fx-background-color: #f3dfc8; }
+.escura { -fx-background-color: #b8703a; }
+.clara.ultima { -fx-background-color: #f5d28a; }
+.escura.ultima { -fx-background-color: #cf9434; }
+.casa.destino { -fx-border-color: #3a1603; }
+.casa.escolhida { -fx-background-color: #ffe9a8; -fx-border-color: #3a1603; }
+.casa.xeque { -fx-background-color: #d9412b; }
+.casa:focus-visible { -fx-border-color: #1d3f73; -fx-border-style: segments(6, 4); }
+.painel { -fx-padding: 16 20 16 4; -fx-pref-width: 290; }
+.vez { -fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #3a1603; }
+.recado { -fx-text-fill: #8a1f11; }
+.cabecalho { -fx-font-weight: bold; -fx-text-fill: #6e3208; -fx-padding: 4 0 0 0; }
+.button, .choice-box { -fx-background-radius: 4; -fx-background-insets: 0; -fx-background-color: #a34a0c; -fx-text-fill: white; -fx-padding: 7 12 7 12; }
+.button:hover, .choice-box:hover { -fx-background-color: #7f3a09; }
+.button:focus-visible, .choice-box:focus-visible { -fx-background-color: #3a1603, #a34a0c; -fx-background-insets: 0, 2; }
+.choice-box > .label { -fx-text-fill: white; }
+.choice-box > .open-button > .arrow { -fx-background-color: white; }
+.text-area, .text-field { -fx-background-radius: 0; -fx-font-family: monospace; -fx-font-size: 12px; }
+.text-area .content { -fx-background-radius: 0; }

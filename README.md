@@ -39,7 +39,8 @@ Você não recebe o jogo pronto. Recebe as regras, o contrato e os testes de cad
 | `projeto/` | os modelos do projeto final: pedido de revisão e registro de decisão, com um exemplo |
 | `tests/aulaNN/` | os testes JUnit 5 de cada aula |
 | `examples/posicoes/` | posições em FEN |
-| `gui/`, `ai/` | o tabuleiro JavaFX e a IA do autor, que chegam depois da última aula |
+| `gui/` | o tabuleiro em JavaFX, que joga com o **seu** motor: `mvn -f gui/pom.xml javafx:run` (veja `gui/README.md`) |
+| `ai/` | a IA do autor, que ainda vai chegar |
 
 ## Como rodar os testes
 
@@ -49,6 +50,7 @@ Você precisa do JDK 21 e do Maven.
 mvn test                              # todas as aulas
 mvn test -Dtest='aula12.*Test'        # só uma aula
 bash tests/confere-aulas.sh           # as aulas listadas em aulas-feitas.txt
+mvn -f gui/pom.xml test               # os testes da tela, sem abrir janela
 ```
 
 Os testes acham o seu motor pela `FabricaDeMotor`: o arquivo `student-engine/META-INF/services/contrato.FabricaDeMotor` diz qual classe usar.
