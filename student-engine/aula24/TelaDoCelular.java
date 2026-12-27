@@ -2,7 +2,7 @@ package aula24;
 
 import java.io.PrintStream;
 
-/** Uma linha por lance, que cabe na tela do Davi: "3. Cf3 | +1 | vez das pretas". */
+/** Uma linha por lance, que cabe na tela da Carla: "3. Cf3 | +1 | vez das pretas". */
 public class TelaDoCelular implements Tela {
     private final PrintStream saida;
 

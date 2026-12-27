@@ -35,7 +35,7 @@ class TabuleiroTest {
         t.colocar(new Peca(TipoPeca.REI, Cor.BRANCAS, "e1"));
         t.colocar(new Peca(TipoPeca.DAMA, Cor.de("Brancas"), "d1"));
         t.colocar(new Peca(TipoPeca.REI, Cor.PRETAS, "e8"));
-        assertEquals(2, t.contarPecas(Cor.BRANCAS), "a dama do Fábio conta entre as brancas");
+        assertEquals(2, t.contarPecas(Cor.BRANCAS), "a dama do Bruno conta entre as brancas");
         assertEquals('D', t.pecaEm("d1").simbolo());
         assertFalse(t.mover("d1e8"), "o rei não é capturado");
         assertEquals(1, t.contarPecas(Cor.PRETAS));

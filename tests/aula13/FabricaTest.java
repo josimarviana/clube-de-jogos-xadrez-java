@@ -38,7 +38,7 @@ class FabricaTest {
         assertInstanceOf(Torre.class, torre);
         assertEquals("Torre das brancas em d4", torre.toString());
         assertEquals(14, torre.casasAlcancadas().size());
-        assertTrue(t.mover("d4d8"), "a torre da Elisa sobe a coluna");
+        assertTrue(t.mover("d4d8"), "a torre do Bruno sobe a coluna");
         assertTrue(t.mover("e1f2"), "o rei também anda");
     }
 

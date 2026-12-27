@@ -13,6 +13,6 @@ Quatro experimentos para fazer:
 - tire o `prefixo` do `Peao`: 3 testes falham; o peão herda o gancho da `Peca`, que devolve a letra do tipo, vazia no peão, e a captura sai `xd5`, sem a coluna;
 - no `notacao` da `Peca`, troque `captura ? "x" : ""` por `""`: 3 testes falham (`Bf7` no lugar de `Bxf7`);
 - na `Partida`, peça a jogada à peça depois do `mover`, e não antes: só 1 teste falha, o da Escandinava, porque o peão que captura em d5 já está em d5 e se anota `dxd5`;
-- devolva à `Peca` um `alcanca` com corpo (`return false;`), sem `abstract`, e apague o `alcanca` da `Torre`: tudo compila, e 4 testes falham (a torre da Elisa fica parada); com a `Peca` abstrata, a mesma `Torre` não compila.
+- devolva à `Peca` um `alcanca` com corpo (`return false;`), sem `abstract`, e apague o `alcanca` da `Torre`: tudo compila, e 4 testes falham (a torre do Bruno fica parada); com a `Peca` abstrata, a mesma `Torre` não compila.
 
 Rode com `bash tests/confere-aulas.sh 13` ou `mvn test -Dtest='aula13.*Test'`.

@@ -20,7 +20,7 @@ class CorTest {
     @Test
     void limite_textoComMaiusculasEEspacos() {
         assertSame(Cor.BRANCAS, Cor.de("brancas"));
-        assertSame(Cor.BRANCAS, Cor.de("Brancas"), "o Brancas do Fábio");
+        assertSame(Cor.BRANCAS, Cor.de("Brancas"), "o Brancas do Bruno");
         assertSame(Cor.PRETAS, Cor.de(" PRETAS "));
         assertSame(Cor.BRANCAS, Cor.BRANCAS.adversaria().adversaria(), "duas trocas de vez voltam ao começo");
     }

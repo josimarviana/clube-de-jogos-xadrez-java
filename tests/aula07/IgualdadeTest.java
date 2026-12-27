@@ -12,7 +12,7 @@ class IgualdadeTest {
         Tabuleiro t = Tabuleiro.posicaoInicial();
         assertTrue(t.mover(Lance.de("e2e4")));
         Peca peao = t.pecaEm("e4");
-        assertEquals(Posicao.de("e4"), peao.getPosicao(), "a pergunta do Davi");
+        assertEquals(Posicao.de("e4"), peao.getPosicao(), "a pergunta da Ana");
         assertEquals("Peão das brancas em e4", peao.toString());
         assertTrue(t.mover("e7-e5"));
         assertTrue(t.toString().contains("4 . . . . P . . ."), t.toString());

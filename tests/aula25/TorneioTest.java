@@ -128,7 +128,7 @@ class TorneioTest {
                 () -> torneio.registrar(DAVI, ANA, VITORIA_BRANCAS));
         assertEquals("Davi de brancas contra Ana não está na tabela", e.getMessage());
         assertThrows(IllegalArgumentException.class,
-                () -> torneio.registrar(ANA, new Socio("Fábio"), VITORIA_BRANCAS));
+                () -> torneio.registrar(ANA, new Socio("Fernanda"), VITORIA_BRANCAS));
     }
 
     @Test
